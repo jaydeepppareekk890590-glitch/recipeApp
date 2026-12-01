@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Recipe Explorer</string>
+    <string name="refresh">Refresh categories</string>
+    <string name="search">Search categories</string>
+    <string name="loading">Loading categories…</string>
+    <string name="load_error">Couldn’t load categories. Check your connection and try again.</string>
+    <string name="saved_copy">Couldn’t refresh. Showing previous categories.</string>
+    <string name="empty_categories">No categories are available right now.</string>
+    <string name="no_results">No matching categories</string>
+    <string name="retry">Try again</string>
+    <string name="category">Category</string>
+    <string name="back">Back</string>
+    <string name="unavailable">This category is no longer available.</string>
+    <string name="no_description">No description is available.</string>
+    <string name="image_unavailable">Image unavailable</string>
+</resources>
